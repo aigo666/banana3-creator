@@ -23,6 +23,9 @@ Token 与配置仅保存在本机浏览器 `localStorage`，不会上传到第�
 
 ![创作工作台](docs/screenshots/workbench.jpg)
 
+<img width="1118" height="987" alt="image" src="https://github.com/user-attachments/assets/1f5a2b85-942a-4496-8716-d8a49ecbba58" />
+
+
 ### 连接设置
 
 自行配置协议、Base URL、Token、模型 ID 与超时。适配各种中转站，也可切到 Google 原生协议。
